@@ -1,6 +1,6 @@
-# Hack the Herd
+# HackTheHerd
 
-A demo placeholder website for **Hack the Herd**, Amherst College's student hackathon.
+A demo placeholder website for **HackTheHerd**, Amherst College's student hackathon.
 
 Built with [React](https://react.dev) and [Vite](https://vitejs.dev).
 
@@ -21,6 +21,3 @@ Open [http://localhost:5173](http://localhost:5173) in your browser.
 | `npm run build`   | Production build (outputs `dist/`) |
 | `npm run preview` | Preview production build       |
 
-## Note
-
-This is a demo placeholder site and is not an official Amherst College page.
