@@ -12,6 +12,9 @@ function Hero() {
           <a className="btn-primary" target="_blank" href="https://docs.google.com/forms/d/e/1FAIpQLSeXIbXLOgNINLm6TUU-jQLypqlNgk1X_EbQteLMSFqvaS8Z-w/viewform?usp=sharing&ouid=118046697053867589792">
               Join the Waitlist!
           </a>
+          <a className="btn-secondary" target="_blank" href="https://hack-the-herd-2026.devpost.com/?preview_token=F9Rt2lP4XPUD%2BfwwRIPWGByCEVZTOT2lam%2FzeNDjow0%3D">
+            Devpost
+          </a>
           <a href="#about" className="btn-secondary">
             Learn more
           </a>
