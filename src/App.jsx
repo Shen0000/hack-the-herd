@@ -1,0 +1,23 @@
+import Nav from './components/Nav'
+import Hero from './components/Hero'
+import About from './components/About'
+import EventDetails from './components/EventDetails'
+import FAQ from './components/FAQ'
+import Footer from './components/Footer'
+
+function App() {
+  return (
+    <div className="site">
+      <Nav />
+      <main>
+        <Hero />
+        <About />
+        <EventDetails />
+        <FAQ />
+      </main>
+      <Footer />
+    </div>
+  )
+}
+
+export default App
