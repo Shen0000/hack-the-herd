@@ -3,14 +3,12 @@ function Footer() {
     <footer className="footer">
       <div className="container">
         <p className="footer-logo">Hack the Herd</p>
+        <p className="footer-credits">— CREDITS —</p>
         <p>
-          Hosted by Amherst College ·{' '}
-          <a href="https://www.amherst.edu" target="_blank" rel="noreferrer">
-            amherst.edu
-          </a>
+          Hosted by Amherst College
         </p>
-        <p className="footer-disclaimer">
-          Demo placeholder site · Not an official Amherst College page
+        <p className="footer-disclaimer blink-slow">
+          ▶ Copyright © 2026 Hack the Herd
         </p>
       </div>
     </footer>

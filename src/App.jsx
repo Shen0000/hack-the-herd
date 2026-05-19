@@ -8,6 +8,8 @@ import Footer from './components/Footer'
 function App() {
   return (
     <div className="site">
+      <div className="scanlines" aria-hidden="true" />
+      <div className="arcade-bg" aria-hidden="true" />
       <Nav />
       <main>
         <Hero />

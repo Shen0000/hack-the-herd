@@ -3,6 +3,9 @@ function Nav() {
     <header className="nav">
       <div className="container nav-inner">
         <a href="#" className="nav-logo">
+          <span className="nav-logo-icon" aria-hidden="true">
+            ▶
+          </span>
           Hack the Herd
         </a>
         <ul className="nav-links">
@@ -16,6 +19,9 @@ function Nav() {
             <a href="#faq">FAQ</a>
           </li>
         </ul>
+        <span className="nav-credits" aria-hidden="true">
+          CREDITS ×∞
+        </span>
       </div>
     </header>
   )

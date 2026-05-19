@@ -1,7 +1,7 @@
 const FAQ_ITEMS = [
   {
     q: 'Who can participate?',
-    a: 'Hack the Herd is open to Amherst College students. Additional eligibility details will be posted when registration opens.',
+    a: 'Hack the Herd is open to all college students across the world. Additional eligibility details will be posted when registration opens.',
   },
   {
     q: 'Do I need a team?',
@@ -20,15 +20,16 @@ const FAQ_ITEMS = [
 function FAQ() {
   return (
     <section id="faq" className="section">
-      <div className="container">
-        <span className="section-label">FAQ</span>
-        <h2>Common questions</h2>
+      <div className="container arcade-panel">
+        <span className="section-label">STAGE 03 — HELP</span>
+        <h2>FAQ</h2>
         <p className="section-intro">
-          Quick answers while we finalize event details.
+          Game manual: quick answers while we finalize event details.
         </p>
         <div className="faq-list">
-          {FAQ_ITEMS.map((item) => (
+          {FAQ_ITEMS.map((item, index) => (
             <article key={item.q} className="faq-item">
+              <span className="faq-num">Q{index + 1}</span>
               <h3>{item.q}</h3>
               <p>{item.a}</p>
             </article>
