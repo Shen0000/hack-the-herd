@@ -5,7 +5,7 @@ function EventDetails() {
         <span className="section-label">STAGE 02 — MAP</span>
         <h2>When &amp; where</h2>
         <p className="section-intro">
-          Your mission briefing — dates and logistics for the main quest.
+          Your mission briefing: dates and logistics for the main quest.
         </p>
         <div className="details-grid">
           <div className="detail-card">
@@ -13,7 +13,7 @@ function EventDetails() {
               📅
             </span>
             <strong>Date</strong>
-            <span>Sept 26–27, 2026</span>
+            <span>Feb 20-21, 2027</span>
           </div>
           <div className="detail-card">
             <span className="detail-icon" aria-hidden="true">
